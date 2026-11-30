@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "content_version": 1,
+  "datasets": {
+    "people": 1,
+    "shahnameh": 1,
+    "calendar": 1,
+    "sources": 1,
+    "supporters": 1
+  },
+  "languages": [
+    "fa",
+    "en",
+    "de"
+  ]
+}

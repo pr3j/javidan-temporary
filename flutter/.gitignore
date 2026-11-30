@@ -1,0 +1,16 @@
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+*.g.dart
+!lib/core/localization/generated/*.g.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+.vscode/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+javidan.iml

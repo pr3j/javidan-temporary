@@ -1,0 +1,42 @@
+[
+  {
+    "id": "demo-person-1",
+    "name": {
+      "en": "Demo Record",
+      "fa": "رکورد نمونه",
+      "de": "Demo-Eintrag"
+    },
+    "dayOfYear": 229,
+    "yearDisplay": {
+      "en": "Year — Year (placeholder)",
+      "fa": "سال — سال (نمونه)",
+      "de": "Jahr — Jahr (Platzhalter)"
+    },
+    "shortDescription": {
+      "en": "This is placeholder demo content bundled with the app, not a real archive entry.",
+      "fa": "این محتوایی نمایشی است که همراه با برنامه ارائه شده و رکورد واقعی آرشیو نیست.",
+      "de": "Dies ist ein Platzhalter-Demoinhalt, der mit der App gebündelt ist, kein echter Archiveintrag."
+    },
+    "biography": {
+      "en": "Replace this record once the app is connected to the real content archive. This text exists only to demonstrate the person-detail layout — portrait, biography, legacy, about, and sources — and must not be mistaken for verified history.",
+      "fa": "این رکورد را پس از اتصال برنامه به آرشیو واقعی محتوا جایگزین کن. این متن تنها برای نمایش چیدمان صفحهٔ فرد — تصویر، زندگی‌نامه، یادگار، دربارهٔ او و منابع — وجود دارد و نباید با تاریخ تأیید‌شده اشتباه گرفته شود.",
+      "de": "Ersetze diesen Eintrag, sobald die App mit dem echten Inhaltsarchiv verbunden ist. Dieser Text dient nur der Veranschaulichung des Personendetail-Layouts und darf nicht mit verifizierter Geschichte verwechselt werden."
+    },
+    "legacy": [
+      {
+        "type": "text",
+        "title": "Placeholder legacy item",
+        "caption": "Demo content only."
+      }
+    ],
+    "about": {
+      "en": "Additional notes field, shown here empty of real content on purpose.",
+      "fa": "بخش یادداشت‌های تکمیلی، که عمداً بدون محتوای واقعی نمایش داده شده است.",
+      "de": "Zusätzliches Notizfeld, hier absichtlich ohne echten Inhalt dargestellt."
+    },
+    "evidenceStatus": "unknown",
+    "sourceIds": [
+      "demo-source-1"
+    ]
+  }
+]

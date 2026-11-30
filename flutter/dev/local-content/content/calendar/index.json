@@ -1,0 +1,46 @@
+[
+  {
+    "id": "demo-calendar-system",
+    "name": {
+      "en": "Demo Calendar System",
+      "fa": "نظام تقویمی نمونه",
+      "de": "Demo-Kalendersystem"
+    },
+    "description": {
+      "en": "Placeholder calendar system. The real default should be the Shahanshahi Zoroastrian calendar per the research document — this demo exists only to exercise the system picker and event list UI.",
+      "fa": "نظام تقویمی نمونه. تقویم پیش‌فرض واقعی باید بر پایهٔ سند پژوهشی، تقویم شاهنشاهی زرتشتی باشد — این نمونه تنها برای آزمودن رابط انتخاب‌گر نظام و فهرست رویدادها وجود دارد.",
+      "de": "Platzhalter-Kalendersystem. Der echte Standard sollte laut Forschungsdokument der schahanschahische zoroastrische Kalender sein — diese Demo dient nur dem Testen der Systemauswahl und der Ereignisliste."
+    },
+    "isDefault": true,
+    "recordType": "system"
+  },
+  {
+    "id": "demo-event-1",
+    "name": {
+      "en": "Placeholder Observance",
+      "fa": "آیین نمونه",
+      "de": "Platzhalter-Anlass"
+    },
+    "calendarSystemId": "demo-calendar-system",
+    "alternateNames": [],
+    "dateRuleDisplay": {
+      "en": "Date rule placeholder",
+      "fa": "قاعدهٔ تاریخ (نمونه)",
+      "de": "Platzhalter-Datumsregel"
+    },
+    "meaning": {
+      "en": "Placeholder meaning text for exercising the event detail layout.",
+      "fa": "متن معنای نمونه برای آزمودن چیدمان صفحهٔ جزئیات رویداد.",
+      "de": "Platzhalter-Bedeutungstext zum Testen des Ereignisdetail-Layouts."
+    },
+    "historicalBackground": null,
+    "modernPractice": null,
+    "regionalVariation": null,
+    "associatedFigureIds": [],
+    "evidenceStatus": "unknown",
+    "sourceIds": [
+      "demo-source-1"
+    ],
+    "recordType": "event"
+  }
+]

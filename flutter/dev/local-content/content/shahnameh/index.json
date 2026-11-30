@@ -1,0 +1,46 @@
+[
+  {
+    "id": "demo-section-1",
+    "title": {
+      "en": "Placeholder Section One",
+      "fa": "بخش نمونهٔ یک",
+      "de": "Platzhalterabschnitt Eins"
+    },
+    "order": 1,
+    "chapter": {
+      "en": "Demo chapter",
+      "fa": "فصل نمونه",
+      "de": "Demo-Kapitel"
+    },
+    "estimatedMinutes": 4,
+    "body": {
+      "en": "This is placeholder reading text used only to exercise the Shahnameh reader's layout, typography, and parchment/night modes. Real Shahnameh text must come from the research-backed content archive — do not treat this paragraph as literary content.",
+      "fa": "این متنی نمایشی است که تنها برای آزمودن چیدمان، تایپوگرافی و حالت‌های کاغذ کهنه/شب صفحهٔ خوانش شاهنامه به کار رفته است. متن واقعی شاهنامه باید از آرشیو محتوای مبتنی بر پژوهش بیاید — این پاراگراف را متن ادبی واقعی به شمار نیاور.",
+      "de": "Dies ist ein Platzhaltertext, der nur zum Testen von Layout, Typografie und Pergament-/Nachtmodus des Schahname-Lesers dient. Der echte Schahname-Text muss aus dem forschungsbasierten Inhaltsarchiv stammen — betrachte diesen Absatz nicht als literarischen Inhalt."
+    },
+    "sourceIds": [
+      "demo-source-1"
+    ]
+  },
+  {
+    "id": "demo-section-2",
+    "title": {
+      "en": "Placeholder Section Two",
+      "fa": "بخش نمونهٔ دو",
+      "de": "Platzhalterabschnitt Zwei"
+    },
+    "order": 2,
+    "chapter": {
+      "en": "Demo chapter",
+      "fa": "فصل نمونه",
+      "de": "Demo-Kapitel"
+    },
+    "estimatedMinutes": 6,
+    "body": {
+      "en": "A second placeholder section, so the landing page's progress indicator and chapter list have more than one row to render.",
+      "fa": "دومین بخش نمونه، تا نشانگر پیشرفت و فهرست فصل‌های صفحهٔ اصلی بیش از یک ردیف برای نمایش داشته باشند.",
+      "de": "Ein zweiter Platzhalterabschnitt, damit der Fortschrittsanzeiger und die Kapitelliste der Startseite mehr als eine Zeile zum Rendern haben."
+    },
+    "sourceIds": []
+  }
+]

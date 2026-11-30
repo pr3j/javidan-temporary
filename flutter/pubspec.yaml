@@ -1,0 +1,110 @@
+name: javidan
+description: >
+  Javidan (جاویدان) — a quiet digital archive of Iranian cultural memory:
+  people, the Shahnameh, calendars and festivals, history and heritage.
+  Free. Open-source. Ad-free. Offline-first.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.33.0"
+  # This project uses Color.withValues(...) and WidgetStateProperty
+  # (Flutter 3.27+), and DropdownButtonFormField's `initialValue` param
+  # (replacing the deprecated `value` param, introduced after 3.33). If
+  # you're on an older stable Flutter, either upgrade (`flutter upgrade`)
+  # or: replace withValues(alpha:) with withOpacity(...), replace
+  # WidgetStateProperty with MaterialStateProperty (design_system/), and
+  # replace `initialValue:` with `value:` in
+  # features/contribute/contribute_screen.dart's two dropdowns.
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Networking
+  dio: ^5.4.3
+  connectivity_plus: ^6.0.3
+
+  # Notifications (§41, opt-in only)
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  flutter_timezone: ^3.0.1
+
+  # Local persistence
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.3
+  shared_preferences: ^2.2.3
+
+  # Media
+  cached_network_image: ^3.3.1
+  flutter_cache_manager: ^3.4.1
+
+  # Formatting / i18n helpers
+  intl: ^0.19.0
+
+  # Integrity / links
+  crypto: ^3.0.3
+  url_launcher: ^6.2.6
+  collection: ^1.18.0
+
+  # Dev-time font fallback ONLY. Production builds should replace this with
+  # properly licensed, bundled font assets for true offline-first behavior.
+  # See README §Typography before shipping.
+  google_fonts: ^6.2.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  sqflite_common_ffi: ^2.3.4  # test-only: lets sqflite code run under `flutter test`
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/config/
+    - assets/branding/
+
+# Real brand assets, sampled and derived from the logo files you provided
+# (see assets/branding/ — sources copied in, dark-mode variants derived).
+# Brand navy #173A5E / brand cream #F1EBDD are also the canonical values in
+# lib/core/design_system/tokens/app_colors.dart — keep them in sync if the
+# logo ever changes.
+#
+# Run `dart run flutter_launcher_icons` after `flutter create .` has
+# generated the android/ and ios/ folders, to generate real launcher icons
+# from these assets.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/branding/app_icon.png"
+  adaptive_icon_background: "#173A5E"
+  adaptive_icon_foreground: "assets/branding/app_icon_adaptive_fg.png"
+  min_sdk_android: 21
+
+  # Fonts are intentionally NOT declared yet. Javidan's identity depends on
+  # a properly licensed Persian typeface (e.g. Vazirmatn, OFL-licensed) and
+  # a strong Latin literary face. Add the .ttf/.otf files under assets/fonts/
+  # and declare them here before release. See core/design_system/tokens/typography.dart.
+  # fonts:
+  #   - family: Vazirmatn
+  #     fonts:
+  #       - asset: assets/fonts/Vazirmatn-Regular.ttf
+  #       - asset: assets/fonts/Vazirmatn-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Vazirmatn-Bold.ttf
+  #         weight: 700

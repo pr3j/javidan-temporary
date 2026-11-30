@@ -1,0 +1,18 @@
+License
+
+The license for this project has not yet been finalized.
+
+Javidan is intended to be released as free, open-source software, with
+the application source code and the archive's content (text,
+photographs, translations, portraits, and other media) licensed
+separately, since content contributed under a community review process
+may carry different rights and attribution requirements than the
+application code itself.
+
+Until a specific license is chosen and this file is replaced with its
+full text, no permission is granted to copy, modify, or redistribute this
+software beyond what is necessary to review, build, and test it locally.
+
+See OpenSourceConfig in lib/features/opensource/open_source_screen.dart
+for the current placeholder license identifier, and the License section
+of README.md for further context.

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "demo-source-1",
+    "title": {
+      "en": "Placeholder Source",
+      "fa": "منبع نمونه",
+      "de": "Platzhalterquelle"
+    },
+    "author": "Demo Author",
+    "publication": "Javidan Demo Dataset",
+    "date": "2026",
+    "notes": {
+      "en": "This is a placeholder citation used only for development. It is not a real source.",
+      "fa": "این یک ارجاع نمونه است که تنها برای توسعه استفاده می‌شود و منبع واقعی نیست.",
+      "de": "Dies ist ein Platzhalterzitat, das nur für die Entwicklung verwendet wird. Es ist keine echte Quelle."
+    }
+  }
+]
